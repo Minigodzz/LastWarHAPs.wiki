@@ -40,6 +40,12 @@ Please behave in the chatroom
 That's all... Have fun!
 
 ## 课金小贴士 Tips for spending for the game
-                                
+上官网课金，官方会送多5%的金砖
+You will receive additional 5% of value if you top up via the official website  
+![image](https://github.com/user-attachments/assets/d3afcae7-e86a-4d75-bdc3-6787ab68e706)  
+
+点这里可以查看剩余的金砖  
+You can check you balance gold bricks here  
+![image](https://github.com/user-attachments/assets/2be0fcae-6344-48b4-b05f-dfe101537d75)  
 
 
